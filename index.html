@@ -5,16 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Portfolio of Aron Kerr Lopez — Electrical Engineering Graduate and aspiring Virtual Assistant.">
   <title>Aron Kerr Lopez | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home">AKL<span>.</span></a>
+    <nav class="nav container">
+      <a class="logo" href="#home">AKL<span>.</span></a>
       <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
       <div class="nav-links">
         <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
-        <a href="#experience">Experience</a><a class="nav-cta" href="#contact">Contact</a>
+        <a href="#experience">Experience</a><a href="#contact" class="nav-contact">Contact</a>
       </div>
     </nav>
   </header>
@@ -22,100 +25,110 @@
   <main>
     <section class="hero container" id="home">
       <div class="hero-copy">
-        <p class="eyebrow">PORTFOLIO · 2026</p>
-        <h1>Hi, I'm <span>Aron Kerr Lopez.</span></h1>
-        <h2>Electrical Engineering Graduate <span class="muted">|</span> Aspiring Virtual Assistant</h2>
-        <p class="lead">I combine an engineering background with practical experience in documentation, data organization, software simulations, and technical projects. I'm open to remote opportunities where I can contribute, learn, and grow.</p>
+        <p class="eyebrow">PORTFOLIO · PHILIPPINES</p>
+        <h1>Aron Kerr Lopez</h1>
+        <h2>Electrical Engineering Graduate <span>|</span> Aspiring Virtual Assistant</h2>
+        <p class="lead">I combine an engineering background with practical skills in data organization, documentation, technical projects, and digital tools.</p>
         <div class="hero-actions">
-          <a class="button primary" href="#projects">Explore my work</a>
+          <a class="button primary" href="#projects">Explore my projects</a>
           <a class="button secondary" href="#contact">Get in touch</a>
         </div>
-        <p class="availability"><span class="dot"></span> Open to entry-level remote opportunities</p>
       </div>
-      <aside class="hero-card">
-        <div class="avatar">AKL</div>
-        <p class="card-label">AREAS OF INTEREST</p>
-        <div class="interest-list"><span>Virtual Assistance</span><span>Data Entry & Research</span><span>Technical Support</span><span>Engineering Technology</span></div>
-        <div class="card-footer">Based in the Philippines · Flexible availability</div>
-      </aside>
-    </section>
-
-    <section class="section section-soft" id="about">
-      <div class="container narrow">
-        <p class="eyebrow">01 / ABOUT</p>
-        <h2 class="section-title">A practical, detail-oriented learner.</h2>
-        <p class="section-intro">I have an Electrical Engineering background and gained hands-on exposure to industrial operations during my internship at Del Monte Philippines, JMC Packing Plant. Through academic work and personal projects, I have used Microsoft Office, PLC programming and simulation, Node-RED, Grafana, MySQL, C++, and design tools.</p>
-        <p class="body-copy">I am interested in remote work involving administrative support, data entry, online research, documentation, and technical assistance. I value accuracy, clear communication, and learning new systems and workflows.</p>
+      <div class="hero-panel">
+        <span class="panel-label">AREAS OF INTEREST</span>
+        <p>Data &amp; Spreadsheet Support</p><p>Technical Documentation</p><p>Engineering &amp; Automation</p>
       </div>
     </section>
 
-    <section class="section container" id="skills">
-      <p class="eyebrow">02 / SKILLS</p>
-      <h2 class="section-title">Tools and capabilities</h2>
-      <p class="section-intro">Skills developed through academic coursework, thesis work, laboratory activities, and personal projects. Proficiency varies by tool and task.</p>
-      <div class="skill-grid">
-        <article class="skill-card"><h3>Administrative & Productivity</h3><div class="tags"><span>Microsoft Excel</span><span>Microsoft Word</span><span>PowerPoint</span><span>Data Entry</span><span>Internet Research</span><span>Technical Documentation</span></div></article>
-        <article class="skill-card"><h3>Data & Monitoring</h3><div class="tags"><span>MySQL</span><span>Grafana</span><span>Node-RED</span><span>Data Organization</span></div></article>
-        <article class="skill-card"><h3>Engineering & Programming</h3><div class="tags"><span>PLC Programming</span><span>C++ Basics</span><span>CAD / PCB Design</span><span>3D Design</span></div></article>
-      </div>
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">INTRODUCTION</p><h2>About Me</h2></div>
+      <p class="section-text">I am an Electrical Engineering graduate with academic and project experience in industrial motor monitoring, data forecasting, robotics, and electronic design. I am interested in entry-level virtual assistance and support roles where I can contribute through organized work, attention to detail, research, and a willingness to learn.</p>
     </section>
 
-    <section class="section section-soft" id="projects">
+    <section class="section soft" id="skills">
       <div class="container">
-        <p class="eyebrow">03 / SELECTED PROJECTS</p>
-        <h2 class="section-title">Academic and personal work</h2>
-        <p class="section-intro">Examples of tools and skills I have practiced. Project evidence images can be added to the image placeholders below.</p>
-        <div class="project-grid">
-          <article class="project-card featured">
-            <div class="project-image image-placeholder"><span>ADD GRAFANA SCREENSHOT</span><small>assets/images/grafana-dashboard.png</small></div>
-            <div class="project-content"><p class="project-type">ACADEMIC THESIS · SOFTWARE SIMULATION</p><h3>Industrial Motor Monitoring & Fault Detection</h3>
-              <p>Designed and evaluated a simulated monitoring concept for five critical three-phase induction motors. The project combines simulated PLC fault logic with Node-RED data processing, MySQL records, and Grafana dashboards.</p>
-              <div class="tags"><span>PLC Simulation</span><span>Node-RED</span><span>MySQL</span><span>Grafana</span></div>
-              <p class="project-note">Status: software simulation and evaluation only; not deployed or validated in the actual plant.</p>
-            </div>
-          </article>
-          <article class="project-card">
-            <div class="project-image image-placeholder"><span>ADD EXCEL SAMPLE</span><small>assets/images/excel-sample.png</small></div>
-            <div class="project-content"><p class="project-type">ACADEMIC / PERSONAL</p><h3>Spreadsheet Data Organization</h3><p>Used spreadsheets to arrange information, perform basic calculations, format tables, and prepare data for reports and presentations.</p><div class="tags"><span>Excel</span><span>Data Entry</span><span>Reporting</span></div></div>
-          </article>
-          <article class="project-card">
-            <div class="project-image image-placeholder"><span>ADD C++ SCREENSHOT</span><small>assets/images/cpp-project.png</small></div>
-            <div class="project-content"><p class="project-type">ACADEMIC</p><h3>Basic C++ Programming</h3><p>Practiced fundamental programming concepts and problem-solving through basic programs, conditional statements, loops, and functions.</p><div class="tags"><span>C++</span><span>Programming Logic</span></div></div>
-          </article>
-          <article class="project-card">
-            <div class="project-image image-placeholder"><span>ADD CAD / 3D IMAGE</span><small>assets/images/cad-3d-design.png</small></div>
-            <div class="project-content"><p class="project-type">ACADEMIC / PERSONAL</p><h3>CAD, PCB & 3D Design</h3><p>Explored basic computer-aided design, PCB layout, and three-dimensional modeling as part of engineering and personal learning activities.</p><div class="tags"><span>CAD</span><span>PCB Design</span><span>3D Modeling</span></div></div>
-          </article>
+        <div class="section-heading"><p class="eyebrow">WHAT I CAN DO</p><h2>Skills</h2></div>
+        <div class="skill-grid">
+          <article class="skill-card"><h3>Administrative &amp; Productivity</h3><p>Microsoft Excel · Word · PowerPoint · Data Entry · Internet Research · Technical Documentation</p></article>
+          <article class="skill-card"><h3>Data &amp; Monitoring Tools</h3><p>MySQL · Grafana · Node-RED · Spreadsheet Data Organization</p></article>
+          <article class="skill-card"><h3>Engineering &amp; Technical</h3><p>PLC Programming · C++ Basics · PCB Design · 3D CAD Modeling</p></article>
         </div>
       </div>
     </section>
 
-    <section class="section container" id="experience">
-      <p class="eyebrow">04 / EXPERIENCE</p>
-      <h2 class="section-title">Industrial exposure</h2>
-      <div class="timeline-card">
-        <div><p class="project-type">ON-THE-JOB TRAINING</p><h3>Electrical Engineering Intern</h3><p class="muted">Del Monte Philippines · JMC Packing Plant</p></div>
-        <p>Gained exposure to industrial electrical systems, motor operations, maintenance activities, troubleshooting practices, technical observation, and plant safety procedures.</p>
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">SELECTED WORK</p><h2>Projects</h2><p class="section-text">Academic and practical projects demonstrating my technical, analytical, and problem-solving skills.</p></div>
+
+      <article class="project featured">
+        <div class="project-copy">
+          <span class="project-number">01 · THESIS PROJECT</span>
+          <h3>Industrial Motor Monitoring and Fault Detection System</h3>
+          <p>A thesis project proposing a PLC-based monitoring and fault detection system for five critical three-phase induction motors. The dashboard concept presents voltage, current, motor temperature, gearbox temperature, and estimated power, alongside motor status indicators, warning/fault notifications, and trend views.</p>
+          <p>The software work includes simulated PLC fault logic and a separate SCADA/dashboard simulation using Node-RED, MySQL, and Grafana.</p>
+          <div class="tags"><span>PLC Concepts</span><span>Node-RED</span><span>MySQL</span><span>Grafana</span><span>SCADA</span></div>
+          <p class="project-status"><strong>Project status:</strong> Software simulation completed. Physical PLC-to-dashboard integration, installation, and plant validation have not been completed.</p>
+        </div>
+        <div class="project-gallery">
+          <figure><img src="assets/images/motor-main-dashboard.jpg" alt="Overview dashboard showing five monitored motors and status indicators"><figcaption>Main motor overview dashboard</figcaption></figure>
+          <figure><img src="assets/images/motor-individual-dashboard.jpg" alt="Individual motor dashboard with operating values and trend charts"><figcaption>Individual motor dashboard and trends</figcaption></figure>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-copy">
+          <span class="project-number">02 · DATA ANALYSIS</span>
+          <h3>Power Demand Forecasting</h3>
+          <p>An Excel-based forecasting project focused on estimating electrical power demand for Distribution Utilities (DUs) in the Philippines. The workbook organizes historical demand data, applies different forecasting approaches, and compares forecast results using error measurements to evaluate accuracy.</p>
+          <div class="tags"><span>Microsoft Excel</span><span>Forecasting</span><span>Data Analysis</span><span>Error Metrics</span></div>
+        </div>
+        <figure class="single-image"><img src="assets/images/power-demand-forecasting.jpg" alt="Excel workbook containing power demand forecast calculations and error metrics"><figcaption>Forecasting workbook and method comparison</figcaption></figure>
+      </article>
+
+      <article class="project">
+        <div class="project-copy">
+          <span class="project-number">03 · ROBOTICS</span>
+          <h3>Fire-Fighting Robot Development</h3>
+          <p>A robotics project combining 3D modeling, C++ programming, and physical implementation. The prototype was designed to detect fire, navigate/move, and activate a water-spraying mechanism, with remote-control operation as part of its functionality.</p>
+          <div class="tags"><span>C++</span><span>3D CAD</span><span>Robotics</span><span>Hardware Implementation</span></div>
+        </div>
+        <div class="two-images">
+          <figure><img src="assets/images/fire-fighting-robot-3d-model.jpg" alt="3D CAD model of the fire-fighting robot"><figcaption>3D robot model</figcaption></figure>
+          <figure><img src="assets/images/fire-fighting-robot-prototype.jpg" alt="Physical fire-fighting robot prototype"><figcaption>Physical prototype</figcaption></figure>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-copy">
+          <span class="project-number">04 · ELECTRONICS DESIGN</span>
+          <h3>Basic PCB Design</h3>
+          <p>A foundational PCB design exercise involving the arrangement and 3D visualization of electronic components on a circuit board. The project demonstrates basic familiarity with electronic components, component placement, and board layout.</p>
+          <div class="tags"><span>PCB Design</span><span>Electronic Components</span><span>3D Visualization</span></div>
+        </div>
+        <figure class="single-image"><img src="assets/images/pcb-design.jpg" alt="3D visualization of a printed circuit board with electronic components"><figcaption>3D PCB layout visualization</figcaption></figure>
+      </article>
+    </section>
+
+    <section class="section soft" id="experience">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">PRACTICAL EXPOSURE</p><h2>Experience</h2></div>
+        <article class="experience-card">
+          <div><h3>Electrical Engineering Intern</h3><p class="muted">Del Monte Philippines · JMC Packing Plant</p></div>
+          <p>Completed 260 hours of on-site training, gaining exposure to industrial electrical systems, motor operations, maintenance activities, troubleshooting practices, and workplace safety.</p>
+        </article>
       </div>
     </section>
 
-    <section class="section contact-section" id="contact">
-      <div class="container contact-inner">
-        <p class="eyebrow">05 / CONTACT</p>
-        <h2 class="section-title">Let's work together.</h2>
-        <p class="section-intro">I'm open to entry-level remote opportunities, freelance projects, and roles involving administrative, data, or technical support.</p>
-        <div class="contact-links">
-          <!-- Replace the placeholder email and LinkedIn URL before publishing. -->
-          <a class="button primary" href="mailto:YOUR_EMAIL@example.com">Email me</a>
-          <a class="button secondary" href="https://www.onlinejobs.ph/jobseekers/info/5499170" target="_blank" rel="noopener">OnlineJobs.ph profile</a>
-          <a class="text-link" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn profile ↗</a>
-        </div>
-        <p class="small-note">Before publishing, replace YOUR_EMAIL@example.com and the LinkedIn homepage link with your actual contact details.</p>
+    <section class="section container" id="contact">
+      <div class="section-heading"><p class="eyebrow">LET'S CONNECT</p><h2>Contact</h2></div>
+      <p class="section-text">I am open to entry-level opportunities in virtual assistance, data entry, research, administrative support, and technical support.</p>
+      <div class="contact-links">
+        <a href="https://www.onlinejobs.ph/jobseekers/info/5499170" target="_blank" rel="noopener">OnlineJobs.ph Profile ↗</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn — add your profile link ↗</a>
+        <span>Email: add your professional email</span>
       </div>
     </section>
   </main>
-
-  <footer class="footer"><div class="container footer-inner"><span>© <span id="year"></span> Aron Kerr Lopez</span><span>Built with HTML & CSS · Hosted on GitHub Pages</span></div></footer>
+  <footer><div class="container"><p>© 2026 Aron Kerr Lopez · Personal Portfolio</p></div></footer>
   <script src="script.js"></script>
 </body>
 </html>
